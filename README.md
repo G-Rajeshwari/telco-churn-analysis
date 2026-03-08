@@ -9,7 +9,7 @@
 
 ---
 
-## 📌 Project Overview
+##  Project Overview
 
 Customer churn is one of the most critical challenges in the telecom industry. Losing a customer costs 5–10× more than retaining one. This project performs end-to-end churn analysis — from raw data cleaning to ML model comparison — and presents findings in an interactive Power BI dashboard.
 
@@ -17,7 +17,7 @@ Customer churn is one of the most critical challenges in the telecom industry. L
 
 ---
 
-## 📂 Project Structure
+##  Project Structure
 
 ```
 telco-churn-analysis/
@@ -31,7 +31,7 @@ telco-churn-analysis/
 
 ---
 
-## 🗂️ Dataset
+##  Dataset
 
 | Property | Value |
 |---|---|
@@ -45,7 +45,7 @@ telco-churn-analysis/
 
 ---
 
-## 🛠️ Tools & Technologies
+##  Tools & Technologies
 
 | Tool | Purpose |
 |---|---|
@@ -57,7 +57,7 @@ telco-churn-analysis/
 
 ---
 
-## 🔍 Exploratory Data Analysis
+##  Exploratory Data Analysis
 
 ### Data Cleaning
 - Converted `TotalCharges` from string → numeric (11 missing values dropped)
@@ -77,7 +77,7 @@ telco-churn-analysis/
 
 ---
 
-## 🤖 Machine Learning Models
+##  Machine Learning Models
 
 Three classification models trained to predict churn:
 
@@ -92,7 +92,7 @@ Three classification models trained to predict churn:
 
 ---
 
-## 📊 Power BI Dashboard
+##  Power BI Dashboard
 
 The interactive dashboard includes:
 
@@ -107,7 +107,7 @@ The interactive dashboard includes:
 
 ---
 
-## 📈 Key Business Insights
+##  Key Business Insights
 
 1. **Month-to-month contracts are the #1 churn driver** — 842 out of 939 churned customers were on monthly plans
 2. **New customers need special attention** — 45% churn in first 12 months; onboarding programs are critical
@@ -117,7 +117,7 @@ The interactive dashboard includes:
 
 ---
 
-## 💡 Business Recommendations
+##  Business Recommendations
 
 | Priority | Action | Expected Impact |
 |---|---|---|
@@ -129,7 +129,7 @@ The interactive dashboard includes:
 
 ---
 
-## 🚀 How to Run
+##  How to Run
 
 ```bash
 # 1. Clone the repo
@@ -145,17 +145,7 @@ jupyter notebook TelcoCustomerChurn.ipynb
 
 ---
 
-## 📝 CV/Resume Highlights
-
-- Analyzed **7,043 customer records** using Python (Pandas, Seaborn, Scikit-Learn)
-- Built **3 ML classification models** (Logistic Regression, Random Forest, Gradient Boosting) achieving ~80% accuracy
-- Identified **month-to-month contracts** as top churn driver (42% churn rate)
-- Designed interactive **Power BI dashboard** with 5 visualizations and 4 filter slicers
-- Delivered **5 prioritized business recommendations** with estimated impact
-
----
-
-## 👩‍💻 Author
+##  Author
 
 **G. Rajeshwari**  
 📧 [GitHub](https://github.com/G-Rajeshwari) | [LinkedIn](https://linkedin.com/in/rajeshwari)
